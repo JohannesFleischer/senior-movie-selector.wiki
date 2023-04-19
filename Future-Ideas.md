@@ -1,0 +1,4 @@
+- add Dropdown with file-suggestions while typing in the poster and video-file in db_client
+- remove remaining external links and replace them with static files
+- create official docker-images
+- add Screenshots in the README

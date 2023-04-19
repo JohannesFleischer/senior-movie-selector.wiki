@@ -2,3 +2,4 @@
 - remove remaining external links and replace them with static files
 - create official docker-images
 - add Screenshots in the README
+- add license

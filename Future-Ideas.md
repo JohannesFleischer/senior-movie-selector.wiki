@@ -1,7 +1,11 @@
-- add dropdown with file-suggestions while typing in the poster and video-file in db_client
-- remove remaining external links and replace them with static files
-- create official docker-images
-- add Screenshots in the README
-- add license
-- add multiple Language support
-- add dependency-file
+Features:
+1. add keyboard/usb-remote support
+2. add dropdown with file-suggestions while typing in the poster and video-file in db_client
+3. remove remaining external links and replace them with static files
+
+General:
+1. create official docker-images
+2. add Screenshots in the README
+3. add license
+4. add multiple Language support
+5. add dependency-file

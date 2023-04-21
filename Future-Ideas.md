@@ -7,5 +7,5 @@ General:
 1. create official docker-images
 2. add Screenshots in the README
 3. add license
-4. add multiple Language support
+4. ~add multiple Language support~ -> english
 5. ~add dependency-file~

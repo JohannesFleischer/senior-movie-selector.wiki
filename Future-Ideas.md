@@ -1,6 +1,6 @@
 Features:
 1. ~add keyboard/usb-remote support~
-2. add dropdown with file-suggestions while typing in the poster and video-file in db_client
+2. add dropdown with file-suggestions while typing in the poster- and video-file in db_client
 3. remove remaining external links and replace them with static files
 
 General:

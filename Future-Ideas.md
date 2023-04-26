@@ -3,6 +3,7 @@ Features:
 2. ~add dropdown with file-suggestions while typing in the poster- and video-file in db_client~
 3. ~remove remaining external links and replace them with static files~
 4. add videoplayer Chrome Support
+5. show previous poster and video values when updating an entry in db_client 
 
 General:
 1. create official docker-images

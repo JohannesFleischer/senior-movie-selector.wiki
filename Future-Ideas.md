@@ -4,7 +4,7 @@ Features:
 3. ~remove remaining external links and replace them with static files~
 4. ~update ui for better text redability~
 5. ~add symlink support for the films and poster folder~
-6. add videoplayer Chrome Support
+6. ~add videoplayer Chrome Support~
 7. show previous poster and video values when updating an entry in db_client 
 
 General:

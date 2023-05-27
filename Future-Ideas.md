@@ -5,7 +5,10 @@ Features:
 4. ~update ui for better text redability~
 5. ~add symlink support for the films and poster folder~
 6. ~add videoplayer Chrome Support~
-7. show previous poster and video values when updating an entry in db_client 
+7. show previous poster and video values when updating an entry in db_client
+8. make DB ex-/importable and check if folder is copyable
+9. create ansible role to install on a raspi via ssh
+
 
 General:
 1. create official docker-images

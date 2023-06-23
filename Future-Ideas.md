@@ -13,6 +13,6 @@ Features:
 General:
 1. ~create official docker-images~
 2. add Screenshots in the README
-3. ~add license~ -> will leave it without that at first
+3. ~add license~ -> will leave it without for the moment
 4. ~add multiple Language support~ -> english
 5. ~add dependency-file~
